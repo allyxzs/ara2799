@@ -1,0 +1,22 @@
+# ARA 2799 — 27xx Family Catalog (local-first static hub)
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local catalog notes and exports (never commit favorites)
+notes/
+exports/
+*.local.json
+
+# Node / test artifacts
+node_modules/
+npm-debug.log*
+coverage/
+
+# Build / deploy output
+_site/
+dist/
